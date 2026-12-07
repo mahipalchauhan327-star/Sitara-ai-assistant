@@ -1,0 +1,8 @@
+{
+  "name": "sitara-ai-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "हिंदी में बात करने वाली सितारा AI सहायक",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
